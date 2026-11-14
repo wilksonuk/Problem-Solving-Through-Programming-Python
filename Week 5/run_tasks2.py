@@ -19,3 +19,6 @@ def run_task2():
     # Index 0 holds the minimum, index 1 holds the maximum
     print(f"Minimum likelihood of falling: {min_max[0]}%")
     print(f"Maximum likelihood of falling: {min_max[1]}%")
+
+
+run_task2()
